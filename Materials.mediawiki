@@ -1,0 +1,75 @@
+== <p style="text-align: center;"><strong><FONT size="6">This page is being worked on! Information might be missing.</FONT></strong></p> ==
+
+<FONT size="3">
+
+<p>
+<blockquote>
+<strong>
+This mod requires industrialcraft-2-2.2.589-experimental and forge 1.7.10-10.13.0.1272 or newer to run. This is an open, free to use community project made to entertain. Do not look forward to regular updates or usage of every suggestion. --[[User:Firecai2|Firecai2]] 17:54, 11 October 2014 (CEST). [http://the-eac.nl/wiki/Eac_Mod:Copyrights EAC©]
+</strong>
+</blockquote>
+</p>
+
+<p style="text-align:center">
+[[File:Eacbanner.png|100px|1300px]]
+</p>
+
+== <p style="text-align: center;"><strong><FONT size="6">The Air material</FONT></strong></p> ==
+
+<p>
+<blockquote>
+<em>
+The Air material is some kind of dusty material that fell from the sky in an aerial battle far out in space. It was brought to earth with the exact same meteorite that exterminated all dinosaurs. If this material is combined with, strangely enough, feathers, it forms a very unstable Chemical compound which can be stabilized by bringing it to high temperatures. This forms a strong material which founders called "Air"
+</em>
+</blockquote>
+</p>
+
+<p>
+[[File:Shapeless-dustAiract.gif|thumb|300px]][[Air Ore]] can be found on y levels 0-16, is more rare than diamond and needs an iron pickaxe to be mined. When mined, it drops a single [[Air Ore]]. No [http://minecraft.gamepedia.com/Experience experience] is gained for mining. To recieve some [[Air Dust]] you <strong>must</strong> put a piece of ore into a macerator <i>(In future versions this may change to other/multiple machines)</i>. You will get 2 pieces of air dust from that.
+</p>
+
+<p>
+To use this dust first you must activate it using a single feather per dust as shown in the image to the right. <i>(In future versions this will be done in a tile entity)</i>. Alternatively, if you have more [[Air Dust]] you can make a [[Block of Active Air Dust]](9 [[Active Air Dust]]) using one [[Block of Air Dust]] (crafted with 9 [[Air Dust]]) and surrounding it by 8 feathers.
+</p>
+ 
+<p>
+Then, to obtain useful material, smelting active dust -one by one-  is required to obtain a single "[[Air Ingot]]", which can be crafted into a "[[Block of the 9 Air Ingots]]".[[File:Smelting-ingotAir.gif|thumb|160px]]
+</p>                                                   
+
+<p>
+The tools' stats: mining speed 12, durability 1600, [[mining level 3]](Obsidian/[http://the-eac.nl/wiki/Materials#The_Shadow_material Shadow]). The enchant-ability 13(basically high enough to guarantee efficiency I or better at lvl1+ enchants). An [[Air sword]] adds <strong>+7 attack damage</strong>.
+</p>
+
+<p>
+Here are some basic crafting recipe's:
+</p>
+
+<p>
+[[File:Shaped-Air_Axe.gif]] [[File:Shaped-Air_shovel.gif]] [[File:Shaped-Air_Sword.gif]]
+</p>
+
+== <p style="text-align: center;"><strong><FONT size="6">The Shadow material</FONT></strong></p> ==
+
+<p>
+<blockquote>
+<em>
+The shadow Material is a hard material from the underworld told to be taken from black holes by demons of dark magic, to be literally blown out of them by supernova's and spread very widely to make sure it could not be stolen from them as long as they lived. Unfortunately for them; they went extinct.
+</em>
+</blockquote>
+</p>
+
+<p>
+[[Shadow Ore]] Can be found in [http://minecraft.gamepedia.com/Nether The Nether] at y levels 1-128. It is much more rare than [http://minecraft.gamepedia.com/Nether_quartz nether quartz] and requires an [[Air Pickaxe]](Or a [http://minecraft.gamepedia.com/Diamond_Pickaxe diamond pickaxe]) When mined, it drops a single [[Shadow Ore]]. Once again, no [http://minecraft.gamepedia.com/Experience experience] is gained for mining. To recieve [[Shadow Dust]] you must macerate it into [[Crushed Shadow Ore]], wash it to make [[Purified Crushed Shadow Ore]] and then put it into a thermal centrifuge to get 2 [[Shadow Dust]]. In future versions byproducts may be included.
+</p>
+
+
+
+</FONT>
+
+== <p style="text-align: center;"><strong><FONT size="6">Enderperlite</FONT></strong></p> ==
+<FONT size="3">
+
+<p><blockquote><i> Enderperlite is a very strong material which is guarded by ender guardians. It was created when the pesky endermen took perlite form the human world into the world of minecraft and then into the end. When the enderdragon was angered, multiple endermen were killed, and their ender pearls and ender-blood fused with the perlite to from a magnificently strong material which, through evolution, fused into the bodies of the endermen to form ender guardians.</i></blockquote></p>
+
+<p>[http://www.the-eac.nl/wiki/Enderperlite Enderpe](a)[http://www.the-eac.nl/wiki/Enderperlite rlite] can be recieved by killing [[Ender Guardian]]s. [[Ender Guardian]]s (<i>Should</i>) only spawn in [http://minecraft.gamepedia.com/The_End The End]. Using 4 [[Enderperlite]] (item) you can make 2 [http://www.the-eac.nl/wiki/Block_of_Enderperlite Block]s [http://www.the-eac.nl/wiki/Block_of_Enderperlite of Enderperlite]. Ender guardians currently act just like normal [http://minecraft.gamepedia.com/Enderman endermen], but have a different texture. <i> This <b>will</b> change in the future</i>.</p>
+<p> This material (including corresponding tools (and maybe armour)) is planned to be implemented in the [http://www.the-eac.nl/eac-minecraft-mod Eac mod] V1.4.</p>
