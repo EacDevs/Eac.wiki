@@ -1,0 +1,18 @@
+==<FONT size="7"> Welcome to the Eac wiki </FONT>== 
+
+<table border="1" bgcolor="DCDCFF"><p style="text-align: center;"><tr><td colspan="2">
+<FONT size="5">Pages:</FONT>
+</td></tr></p>
+
+<tr><td>
+<ol>
+ <li> [[Materials]] </li>
+ <li> [http://the-eac.nl/wiki/Eac_Mod:General_disclaimer Disclaimers] </li>
+ <li> [http://the-eac.nl/wiki/Eac_Mod:About About] </li>
+ <li> [http://the-eac.nl/wiki/Eac_Mod:Copyrights EAC&copy;] </li>
+</ol>
+
+</td>
+<td>[[File:Eacbanner.png|900px]]</td><tr>
+
+</table>
