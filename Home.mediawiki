@@ -7,9 +7,9 @@
 <tr><td>
 <ol>
  <li> [[Materials]] </li>
- <li> [http://the-eac.nl/wiki/Eac_Mod:General_disclaimer Disclaimers] </li>
- <li> [http://the-eac.nl/wiki/Eac_Mod:About About] </li>
- <li> [http://the-eac.nl/wiki/Eac_Mod:Copyrights EAC&copy;] </li>
+ <li> [[Disclaimers]] </li>
+ <li> [[http://the-eac.nl/wiki/Eac_Mod:About About]] </li>
+ <li> [[EAC&copy;]] </li>
 </ol>
 
 </td>
