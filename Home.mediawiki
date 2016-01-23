@@ -8,7 +8,7 @@
 <ol>
  <li> [[Materials]] </li>
  <li> [[Disclaimers]] </li>
- <li> [[http://the-eac.nl/wiki/Eac_Mod:About About]] </li>
+ <li> [[About]] </li>
  <li> [[EAC&copy;]] </li>
 </ol>
 
